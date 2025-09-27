@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body>
+  <div class="container">
+    <h2>InstaPay Simple App</h2>
+    <button type="button" onclick="showYourBalance()">Show Balance</button>
+    <h4>Your balance is: <span id="balance">----</span></h4>
+    <br>
+    <h4>Enter money value: </h4>
+    <input type="number" id="moneyValue">
+    <h4>Select your operation: </h4>
+    <label for="deposit">Deposit</label>
+    <input type="radio" id="deposit" name="operation" value="deposit">
+
+    <label for="withdraw">Withdraw</label>
+    <input type="radio" id="withdraw" name="operation" value="withdraw">
+     <br><br>
+    <button type="button" onclick="confirmOperation()">Confirm</button>
+    <button type="button" onclick="showTransactionHistory()" class="transactionBtn">Show Transactions</button>
+  </div>
+    
+
+  <div class="tableSection container">
+    <table  class="table table-dark" style="display:none;">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Before Balance</th>
+                <th>Amount</th>
+                <th>Type</th>
+                <th>After Balance</th>
+            </tr>
+        </thead>
+        <tbody class="tableData"></tbody>
+    </table>
+
+
+  </div>
+    
+    
+    <script src="./script.js"></script>
+</body>
+</html>
